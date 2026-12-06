@@ -1,6 +1,5 @@
 # My Watches – Navigation and Menus in Android
 
-A school exercise for the **Mobile App Development** course (Assignment 8: User Navigation and Menus).
 The app is a simple catalog of my Seiko mod watch collection, split into three categories. The focus is on
 the different types of navigation and on Android menus.
 
