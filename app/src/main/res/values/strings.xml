@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moje ure</string>
+    <string name="app_subtitle">Seiko mod zbirka</string>
+    <string name="title_detail">Podrobnosti</string>
+
+    <!-- Navigacijski predal -->
+    <string name="drawer_open">Odpri meni</string>
+    <string name="drawer_close">Zapri meni</string>
+    <string name="nav_home">Domov</string>
+    <string name="nav_categories">Kategorije</string>
+    <string name="nav_other">Ostalo</string>
+    <string name="nav_favorites">Priljubljeno</string>
+    <string name="nav_settings">Nastavitve</string>
+    <string name="nav_share">Deli aplikacijo</string>
+    <string name="nav_about">O aplikaciji</string>
+
+    <!-- Zavihki -->
+    <string name="tab_diver">Potapljaške</string>
+    <string name="tab_dress">Elegantne</string>
+    <string name="tab_pilot">Pilotske</string>
+    <string name="tab_diver_text">Ure za pod vodo, z vrtljivim obročem.</string>
+    <string name="tab_dress_text">Tanke in preproste ure za lepše priložnosti.</string>
+    <string name="tab_pilot_text">Velike številke, da se jih lepo vidi.</string>
+    <string name="hint_long_press">Klik = podrobnosti, dolg pritisk = meni</string>
+
+    <!-- Meni z možnostmi -->
+    <string name="menu_search">Iskanje</string>
+    <string name="menu_add">Dodaj</string>
+    <string name="menu_sort_asc">Razvrsti A–Ž</string>
+    <string name="menu_sort_desc">Razvrsti Ž–A</string>
+    <string name="menu_settings">Nastavitve</string>
+    <string name="menu_about">O aplikaciji</string>
+
+    <!-- Kontekstni meni -->
+    <string name="ctx_edit">Uredi</string>
+    <string name="ctx_share">Deli</string>
+    <string name="ctx_delete">Izbriši</string>
+    <string name="ctx_favorite">Priljubljeno</string>
+    <string name="ctx_copy">Kopiraj</string>
+
+    <!-- Pogovorna okna in sporočila -->
+    <string name="dialog_add_title">Nova ura</string>
+    <string name="dialog_edit_title">Uredi ime</string>
+    <string name="dialog_name_hint">Ime ure</string>
+    <string name="dialog_delete_title">Izbriši</string>
+    <string name="dialog_delete_msg">Ali res želiš izbrisati to uro?</string>
+    <string name="dialog_favorites_empty">Ni priljubljenih ur.</string>
+    <string name="btn_ok">V redu</string>
+    <string name="btn_save">Shrani</string>
+    <string name="btn_cancel">Prekliči</string>
+    <string name="btn_delete">Izbriši</string>
+    <string name="msg_added">Ura dodana</string>
+    <string name="msg_saved">Shranjeno</string>
+    <string name="msg_deleted">Ura izbrisana</string>
+    <string name="msg_copied">Kopirano</string>
+    <string name="msg_fav_on">Dodano med priljubljene</string>
+    <string name="msg_fav_off">Odstranjeno iz priljubljenih</string>
+    <string name="msg_empty_name">Vpiši ime</string>
+    <string name="msg_settings">Nastavitve še niso narejene</string>
+    <string name="share_via">Deli prek</string>
+    <string name="share_app_text">Moja aplikacija Moje ure (vaja iz navigacije in menijev).</string>
+    <string name="about_text">Moje ure 1.0\nAvtor: Patrik Beltram\n\nVaja 8: navigacija in meniji.</string>
+</resources>
